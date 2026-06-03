@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Access to Safe Drinking Water</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5fbff;
+    color:#333;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0077b6,#00b4d8,#90e0ef);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    margin:10px 0;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 28px;
+    background:white;
+    color:#0077b6;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* COMMON */
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    color:#0077b6;
+    font-size:2.3rem;
+}
+
+.section-title p{
+    color:#666;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0077b6;
+    margin-bottom:10px;
+}
+
+/* OBJECTIVES */
+
+.objectives ul{
+    max-width:800px;
+    margin:auto;
+}
+
+.objectives li{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* SURVEY BOX */
+
+.survey-box{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TIPS */
+
+.tips{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.tip{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* SURVEY PHOTOS */
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.photo-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    width:400px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.photo-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.photo-card p{
+    padding:15px;
+    text-align:center;
+    font-weight:500;
+}
+
+/* CONCLUSION */
+
+.conclusion{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0077b6;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.5rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>💧 Access to Safe Drinking Water</h1>
+
+<p>Community Service Project (CSP)</p>
+
+<p>Prepared by BG-9 Group</p>
+
+<p>Narayana Engineering College</p>
+
+<a class="btn"
+href="https://docs.google.com/forms/d/e/1FAIpQLSfD37H3bp95yyvt8F226F_3xZ-bDeIBlWHLn2z3PTKmvGKXZQ/viewform"
+target="_blank">
+
+Participate in Survey
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section>
+
+<div class="section-title">
+<h2>About the Project</h2>
+<p>Understanding access to safe drinking water through community surveys.</p>
+</div>
+
+<p style="text-align:center;font-size:18px;max-width:900px;margin:auto;">
+Safe drinking water is essential for human health and daily life.
+This project aims to study water availability, identify challenges,
+and create awareness about water purification and hygiene practices.
+</p>
+
+</section>
+
+<!-- PROBLEM -->
+
+<section>
+
+<div class="section-title">
+<h2>Problem Statement</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚰 Water Contamination</h3>
+<p>Unsafe water may contain pollutants and harmful microorganisms.</p>
+</div>
+
+<div class="card">
+<h3>⚠ Poor Sanitation</h3>
+<p>Poor sanitation affects water quality and public health.</p>
+</div>
+
+<div class="card">
+<h3>🦠 Water-Borne Diseases</h3>
+<p>Contaminated water can cause infections and diseases.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- OBJECTIVES -->
+
+<section class="objectives">
+
+<div class="section-title">
+<h2>Objectives</h2>
+</div>
+
+<ul>
+<li>✔ Study the availability of safe drinking water.</li>
+<li>✔ Identify sources of drinking water.</li>
+<li>✔ Understand challenges faced by people.</li>
+<li>✔ Analyze awareness about water purification methods.</li>
+<li>✔ Examine health issues caused by unsafe water.</li>
+<li>✔ Suggest improvements for access to safe drinking water.</li>
+</ul>
+
+</section>
+
+<!-- SURVEY -->
+
+<section>
+
+<div class="section-title">
+<h2>Survey Information</h2>
+</div>
+
+<div class="survey-box">
+
+<p>
+A Google Form survey was conducted to understand drinking water
+sources, purification methods, and awareness regarding safe drinking water.
+</p>
+
+<br>
+
+<a class="btn"
+href="https://docs.google.com/forms/d/e/1FAIpQLSfD37H3bp95yyvt8F226F_3xZ-bDeIBlWHLn2z3PTKmvGKXZQ/viewform"
+target="_blank">
+
+Open Google Form
+
+</a>
+
+</div>
+
+</section>
+
+<!-- AWARENESS -->
+
+<section>
+
+<div class="section-title">
+<h2>Awareness Tips</h2>
+</div>
+
+<div class="tips">
+
+<div class="tip">
+<h3>💧 Boil Water</h3>
+<p>Boil water before drinking to remove harmful germs.</p>
+</div>
+
+<div class="tip">
+<h3>🧪 Use Filters</h3>
+<p>Use RO or water filters for safer drinking water.</p>
+</div>
+
+<div class="tip">
+<h3>🧼 Maintain Hygiene</h3>
+<p>Keep water containers clean and covered.</p>
+</div>
+
+<div class="tip">
+<h3>🌱 Save Water</h3>
+<p>Use water responsibly and avoid wastage.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SURVEY PHOTOS -->
+
+<section>
+
+<div class="section-title">
+<h2>Survey Activities</h2>
+<p>Community interaction and survey data collection</p>
+</div>
+
+<div class="gallery">
+
+<div class="photo-card">
+<img src="survey1.jpg" alt="Survey Photo 1">
+<p>Collecting responses from local residents.</p>
+</div>
+
+<div class="photo-card">
+<img src="survey2.jpg" alt="Survey Photo 2">
+<p>Discussion about safe drinking water awareness.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONCLUSION -->
+
+<section>
+
+<div class="section-title">
+<h2>Conclusion</h2>
+</div>
+
+<div class="conclusion">
+
+Safe drinking water is essential for a healthy society.
+Through this survey, we identified common challenges and
+highlighted the importance of awareness, purification methods,
+and proper sanitation practices.
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>BG-9 Group</h3>
+
+<p>Narayana Engineering College</p>
+
+<p>Community Service Project (CSP)</p>
+
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Access to Safe Drinking Water</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5fbff;
+    color:#333;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:100vh;
+    background:linear-gradient(135deg,#0077b6,#00b4d8,#90e0ef);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    margin-bottom:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 28px;
+    background:white;
+    color:#0077b6;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* SECTION */
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    font-size:2.3rem;
+    color:#0077b6;
+}
+
+.section-title p{
+    color:#666;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0077b6;
+    margin-bottom:10px;
+}
+
+/* OBJECTIVES */
+
+.objectives ul{
+    max-width:800px;
+    margin:auto;
+}
+
+.objectives li{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* SURVEY */
+
+.survey-box{
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TIPS */
+
+.tips{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.tip{
+    background:#ffffff;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* CONCLUSION */
+
+.conclusion{
+    text-align:center;
+    font-size:18px;
+    max-width:900px;
+    margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0077b6;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.5rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>💧 Access to Safe Drinking Water</h1>
+
+<p>Community Service Project (CSP)</p>
+
+<p>Prepared by BG-9 Group</p>
+
+<p>Narayana Engineering College</p>
+
+<a class="btn"
+href="https://docs.google.com/forms/d/e/1FAIpQLSfD37H3bp95yyvt8F226F_3xZ-bDeIBlWHLn2z3PTKmvGKXZQ/viewform"
+target="_blank">
+
+Participate in Survey
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section>
+
+<div class="section-title">
+<h2>About the Project</h2>
+<p>Understanding access to safe drinking water through community survey.</p>
+</div>
+
+<p style="text-align:center;font-size:18px;max-width:900px;margin:auto;">
+Safe drinking water is essential for human health and daily life. This project aims to study the availability of safe drinking water, identify challenges faced by people, and create awareness about water purification and hygiene practices.
+</p>
+
+</section>
+
+<!-- PROBLEM -->
+
+<section>
+
+<div class="section-title">
+<h2>Problem Statement</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚰 Water Contamination</h3>
+<p>Unsafe water can contain harmful pollutants and microorganisms.</p>
+</div>
+
+<div class="card">
+<h3>⚠ Poor Sanitation</h3>
+<p>Improper sanitation practices affect water quality and health.</p>
+</div>
+
+<div class="card">
+<h3>🦠 Water-Borne Diseases</h3>
+<p>Contaminated water can cause diarrhea, typhoid and infections.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- OBJECTIVES -->
+
+<section class="objectives">
+
+<div class="section-title">
+<h2>Objectives</h2>
+</div>
+
+<ul>
+<li>✔ Study the availability of safe drinking water.</li>
+<li>✔ Identify different sources of drinking water.</li>
+<li>✔ Understand problems faced in accessing clean water.</li>
+<li>✔ Analyze awareness about purification and hygiene.</li>
+<li>✔ Examine health issues caused by unsafe water.</li>
+<li>✔ Suggest measures for improving water accessibility.</li>
+</ul>
+
+</section>
+
+<!-- SURVEY -->
+
+<section>
+
+<div class="section-title">
+<h2>Survey Information</h2>
+</div>
+
+<div class="survey-box">
+
+<p>
+A Google Form survey was conducted to understand drinking water sources,
+water purification practices, and awareness regarding safe drinking water.
+</p>
+
+<br>
+
+<a class="btn"
+href="https://docs.google.com/forms/d/e/1FAIpQLSfD37H3bp95yyvt8F226F_3xZ-bDeIBlWHLn2z3PTKmvGKXZQ/viewform"
+target="_blank">
+
+Open Survey Form
+
+</a>
+
+</div>
+
+</section>
+
+<!-- TIPS -->
+
+<section>
+
+<div class="section-title">
+<h2>Awareness Tips</h2>
+</div>
+
+<div class="tips">
+
+<div class="tip">
+<h3>💧 Boil Water</h3>
+<p>Boil drinking water to remove harmful germs.</p>
+</div>
+
+<div class="tip">
+<h3>🧪 Use Filters</h3>
+<p>Use RO or water filters for safer drinking water.</p>
+</div>
+
+<div class="tip">
+<h3>🧼 Maintain Hygiene</h3>
+<p>Keep water storage containers clean and covered.</p>
+</div>
+
+<div class="tip">
+<h3>🌱 Save Water</h3>
+<p>Use water responsibly and avoid wastage.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONCLUSION -->
+
+<section>
+
+<div class="section-title">
+<h2>Conclusion</h2>
+</div>
+
+<div class="conclusion">
+
+Safe drinking water is vital for a healthy society. Through this survey,
+we identified challenges faced by people and highlighted the importance
+of awareness, purification methods, and proper sanitation practices.
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>BG-9 Group</h3>
+
+<p>Narayana Engineering College</p>
+
+<p>Community Service Project (CSP)</p>
+
+</footer>
+
+</body>
+</html>
